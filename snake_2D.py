@@ -1,0 +1,13 @@
+import random
+import sys
+import pygame
+
+CELL_SIZE = 24
+GRID_WIDTH = 28
+GRID_HEIGHT = 18
+WIDTH = CELL_SIZE * GRID_WIDTH
+HEIGHT = CELL_SIZE * GRID_HEIGHT
+FPS = 10
+
+BG_DARK = (18, 22, 28)
+GRID_LINE = (28, 34)
