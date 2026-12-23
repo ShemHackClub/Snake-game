@@ -1,3 +1,4 @@
+#!/usr/bin/env python3
 import os # this let's the OS to intaract with the system 
 import random # this lets us pick random coordinates for the food and power ups
 import sys  # this gives us acces to standard input (stdin) and output (stdout)
